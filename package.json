@@ -14,10 +14,10 @@
   "scripts": {
     "prepublishOnly": "npm run build",
     "predev": "npm run lib",
-    "dev": "vue-up dev",
+    "dev": "node init && vue-up dev",
     "prelib": "rimraf lib/*",
     "lib": "tsc -p tsconfig-lib.json",
-    "build": "npm run lib && vue-up build",
+    "build": "node init && npm run lib && vue-up build",
     "lint": "tslint -p .",
     "format": "prettier --write \"{src/**,src-lib/**,dev/**/*.ts}\"",
     "test": "npm run lint && jest"
